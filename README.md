@@ -321,5 +321,8 @@ write to Prometheus instead and the page stay the same.
 
 ## Licence
 
-Copyright © 2026 Arkadiusz Raj (hijax_pl). GPL-3.0 (`LICENSE`).
+Copyright © 2024–2026 Arkadiusz Raj. Freeware: free to use, also commercially, and to pass on
+unmodified; no warranty. The full text: [LICENSE](LICENSE); the components of other authors in
+a package and their licences (Node.js, fastify, React, uPlot; in the agent the C and C++
+libraries it is linked with): its THIRD-PARTY-NOTICES.
 
