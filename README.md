@@ -31,6 +31,10 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/PC-View
 | the server and the dashboard (Debian, Ubuntu) | `pc-view_<version>_amd64.deb` | `sudo apt install ./pc-view_<version>_amd64.deb`: the service `pc-view` on port 8080, the history in `/var/lib/pc-view`; then <http://localhost:8080/> and View › Hosts… |
 | the agent, on every computer measured | `pc-view-agent_<version>_<arch>.deb` (`amd64`, `arm64`, `armhf`: a Raspberry Pi) | `sudo apt install ./pc-view-agent_<version>_<arch>.deb`: the service `pc-view-agent` on port 9101; or installed from the dashboard over SSH |
 
+The manual as PDF:
+[PC-View-manual.pdf](https://github.com/ArkadiuszRaj/PC-View-release/releases/latest/download/PC-View-manual.pdf),
+[PC-View-podrecznik.pdf](https://github.com/ArkadiuszRaj/PC-View-release/releases/latest/download/PC-View-podrecznik.pdf).
+
 ## Updates
 
 A newer `.deb` installed the same way upgrades the server or the agent; the history and the settings stay.
