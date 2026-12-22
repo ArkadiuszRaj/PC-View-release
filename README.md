@@ -29,6 +29,7 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/PC-View
 | what | file | how |
 |------|------|-----|
 | the server and the dashboard (Debian, Ubuntu) | `pc-view_<version>_amd64.deb` | `sudo apt install ./pc-view_<version>_amd64.deb`: the service `pc-view` on port 8080, the history in `/var/lib/pc-view`; then <http://localhost:8080/> and View › Hosts… |
+| the server and the dashboard (macOS 12+, Apple silicon) | `pc-view-<version>-macos-arm64.zip` (the app), `…-macos-arm64.tar.gz` (the command line) | PC View.app dragged into Applications, its own window; the history kept while it is open, in `~/.local/share/pc-view`; the first time Privacy & Security › Open Anyway (README-macOS.txt in the .tar.gz) |
 | the agent, on every computer measured | `pc-view-agent_<version>_<arch>.deb` (`amd64`, `arm64`, `armhf`: a Raspberry Pi) | `sudo apt install ./pc-view-agent_<version>_<arch>.deb`: the service `pc-view-agent` on port 9101; or installed from the dashboard over SSH |
 
 The manual as PDF:
@@ -164,7 +165,7 @@ controller is reached that way too), once a minute, as root. A sleeping disk is 
 same token goes into the hosts list. The JSON (see `src/shared/types.ts`, `AgentReport`):
 
 ```json
-{"agent":"pc-view-agent/0.1","host":"cad","os":"linux","t":1793982534.72,"uptime_s":619.7,
+{"agent":"pc-view-agent/0.4","host":"cad","os":"linux","t":1793982534.72,"uptime_s":619.7,
  "cpu":{"pct":12.5,"cores":8,"freq_mhz":3400,"load1":0.5,"load5":0.3,"load15":0.2,"temp_c":54,"power_w":23.4,"per_core":[10,15,...]},
  "mem":{"total":16867418112,"used":4952514560,"pct":29.4,"swap_total":0,"swap_used":0},
  "disks":[{"mount":"/","dev":"nvme0n1","total":2.7e11,"used":9.0e10,"pct":22,"read_bps":57174,"write_bps":0,"temp_c":41}],
